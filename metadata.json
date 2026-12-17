@@ -1,0 +1,6 @@
+{
+  "name": "Habibi Public School",
+  "description": "Official website for Habibi Public School, Dingarpur, Uttar Pradesh — Admissions, Academics, Campus Information, and Direct Contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
